@@ -143,6 +143,6 @@ public class GameManager
             }
         }
 
-        Console.WriteLine("Loaded from file!");
+        Console.WriteLine("Loaded from file!!");
     }
 }
